@@ -1,0 +1,82 @@
+a = 5
+b = a + 2
+a = 10
+c = a + b
+
+ans:
+a = 5
+b = 7
+a = 10
+c = 17
+
+
+a = 2 + 3
+b = a + a
+c = b * a
+
+ans:
+a = 5
+b = 10
+c = 50
+
+x = 10
+y = x * 2 + 5
+z = y - x
+
+ans:
+x = 10
+y = 25
+z = 15
+
+a = 1 + 1
+b = a + 2
+c = b + 3
+d = c + 4
+
+ans:
+a = 2
+b = 4
+c = 7
+d = 11
+
+a = 2 * 3 + 4
+b = a * 2 + 1
+
+ans:
+a = 10
+b = 21
+
+a = x + 5
+
+ans:
+a = x + 5
+
+--------------------------------------------------
+
+a = 5 $ 2
+
+Output:
+Lexical Error: Invalid character '$'
+
+a =
+
+Output:
+Syntax Error: Missing expression
+
+b = x + 2
+
+Output:
+Semantic Error: 'x' not defined
+
+a = 5
+b = y + $
+
+Output:
+Lexical Error: Invalid character '$'
+
+Test Case 5: Runtime/Expression Error
+a = 5
+b = a / 0
+
+Output:
+b = ERROR
